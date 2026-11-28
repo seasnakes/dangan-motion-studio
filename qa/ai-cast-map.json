@@ -1,0 +1,114 @@
+[
+  {
+    "slot": "c0",
+    "original": "日向 創",
+    "name": "GPT",
+    "slug": "gpt",
+    "image": "assets/gpt-school-cutout.png"
+  },
+  {
+    "slot": "c1",
+    "original": "七海 千秋",
+    "name": "DeepSeek",
+    "slug": "deepseek",
+    "image": "assets/ai-deepseek.png"
+  },
+  {
+    "slot": "c2",
+    "original": "索妮亞・內瓦麥",
+    "name": "Kimi",
+    "slug": "kimi",
+    "image": "assets/ai-kimi.png"
+  },
+  {
+    "slot": "c3",
+    "original": "終里 赤音",
+    "name": "Grok",
+    "slug": "grok",
+    "image": "assets/ai-grok.png"
+  },
+  {
+    "slot": "c4",
+    "original": "西園寺 日寄子",
+    "name": "小米 MiMo",
+    "slug": "xiaomi",
+    "image": "assets/ai-xiaomi.png"
+  },
+  {
+    "slot": "c5",
+    "original": "田中 眼蛇夢",
+    "name": "Llama",
+    "slug": "llama",
+    "image": "assets/ai-llama.png"
+  },
+  {
+    "slot": "c6",
+    "original": "左右田 和一",
+    "name": "通义千问",
+    "slug": "qwen",
+    "image": "assets/ai-qwen.png"
+  },
+  {
+    "slot": "c7",
+    "original": "小泉 真晝",
+    "name": "MiniMax",
+    "slug": "minimax",
+    "image": "assets/minimax-director.png"
+  },
+  {
+    "slot": "c8",
+    "original": "花村 輝輝",
+    "name": "豆包",
+    "slug": "doubao",
+    "image": "assets/doubao-reference.png"
+  },
+  {
+    "slot": "c9",
+    "original": "狛枝 凪斗",
+    "name": "Claude",
+    "slug": "claude",
+    "image": "assets/ai-claude.png"
+  },
+  {
+    "slot": "c10",
+    "original": "貳大 貓丸",
+    "name": "智谱 GLM",
+    "slug": "glm",
+    "image": "assets/ai-glm.png"
+  },
+  {
+    "slot": "c11",
+    "original": "澪田 唯吹",
+    "name": "Suno",
+    "slug": "suno",
+    "image": "assets/ai-suno.png"
+  },
+  {
+    "slot": "c12",
+    "original": "邊古山 佩子",
+    "name": "Perplexity",
+    "slug": "perplexity",
+    "image": "assets/ai-perplexity.png"
+  },
+  {
+    "slot": "c13",
+    "original": "罪木 蜜柑",
+    "name": "Gemini",
+    "slug": "gemini",
+    "image": "assets/ai-gemini.png"
+  },
+  {
+    "slot": "c14",
+    "original": "九頭龍 冬彥",
+    "name": "文心一言",
+    "slug": "ernie",
+    "image": "assets/ai-ernie.png"
+  },
+  {
+    "slot": "c15",
+    "original": "十神 白夜",
+    "name": "腾讯混元",
+    "slug": "hunyuan",
+    "image": "assets/ai-hunyuan.png"
+  }
+]

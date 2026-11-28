@@ -1,0 +1,142 @@
+{
+  "requestedEntry": "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard",
+  "entryIframe": "https://lmarena-ai-arena-leaderboard.static.hf.space/index.html",
+  "currentDestination": "https://arena.ai/leaderboard/text",
+  "logos": {
+    "gemini": {
+      "organization": "Google",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-gemini-v18.svg",
+      "monochromeAccent": "#987fea",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "claude": {
+      "organization": "Anthropic",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-claude-v18.svg",
+      "monochromeAccent": "#ed915f",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "llama": {
+      "organization": "Meta",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-llama-v18.svg",
+      "monochromeAccent": "#0867df",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "kimi": {
+      "organization": "Moonshot",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-kimi-v18.svg",
+      "monochromeAccent": "#1783ff",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "gpt": {
+      "organization": "OpenAI",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-gpt-v18.svg",
+      "monochromeAccent": "#48bbaa",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "qwen": {
+      "organization": "Alibaba",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-qwen-v18.svg",
+      "monochromeAccent": "#8b72df",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "xiaomi": {
+      "organization": "Xiaomi",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-xiaomi-v18.svg",
+      "monochromeAccent": "#ff6900",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "glm": {
+      "organization": "Z.ai",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-glm-v18.svg",
+      "monochromeAccent": "#598876",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "grok": {
+      "organization": "SpaceXAI",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-grok-v18.svg",
+      "monochromeAccent": "#526fbb",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "deepseek": {
+      "organization": "DeepSeek",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-deepseek-v18.svg",
+      "monochromeAccent": "#4c8ee8",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "ernie": {
+      "organization": "Baidu",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-ernie-v18.svg",
+      "monochromeAccent": "#397be8",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "hunyuan": {
+      "organization": "Tencent",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-hunyuan-v18.svg",
+      "monochromeAccent": "#25b5bf",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "doubao": {
+      "organization": "Bytedance",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-doubao-v18.svg",
+      "monochromeAccent": "#427dde",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "minimax": {
+      "organization": "MiniMax",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-minimax-v18.svg",
+      "monochromeAccent": "#e2167e",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "suno": {
+      "organization": "Suno",
+      "source": "https://suno.com",
+      "path": "assets/logo-suno-v18.svg",
+      "monochromeAccent": "#ff837b",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    },
+    "perplexity": {
+      "organization": "Perplexity",
+      "source": "https://live.standards.site/perplexity/logo",
+      "path": "assets/logo-perplexity-v18.svg",
+      "monochromeAccent": "#209caa",
+      "standaloneFillRules": true,
+      "nativeColorAndGradientsPreserved": true
+    }
+  },
+  "notPresentOnTextLeaderboard": [
+    "suno",
+    "perplexity"
+  ],
+  "supplementedFromOfficialBrandPages": true,
+  "huggingfaceLogoSource": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg",
+  "fix": "SVG case preserved; CSS fills embedded; monochrome marks colored; floor contains no logos."
+}

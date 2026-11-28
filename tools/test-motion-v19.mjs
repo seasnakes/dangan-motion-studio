@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {pressureCue,drawPressure} from '../pressure-design.js';
+import {mascotFlyCue} from '../shot-design.js';
+for(let t=17.5;t<18.4;t+=1/60)assert.equal(pressureCue(t),null);
+assert.equal(pressureCue(26.99),null);assert.equal(pressureCue(28.21),null);assert.ok(pressureCue(27.5).alpha>.99);assert.equal(pressureCue(27).alpha,0);assert.equal(pressureCue(28.2).alpha,0);
+const a=mascotFlyCue(17.8),b=mascotFlyCue(18.05);assert.ok(a.alpha>0&&b.alpha>0&&b.roll-a.roll>2);
+const calls=[],g=new Proxy({globalAlpha:1,createRadialGradient:()=>({addColorStop(){}}),fillText:(...v)=>calls.push(v)},{get:(o,k)=>k in o?o[k]:()=>{},set:(o,k,v)=>(o[k]=v,true)});drawPressure(g,27.5,{});assert.equal(calls[0][0],'!  MODEL OVER DOWNLOADED');assert.equal(calls[0][3],930);
+const source=fs.readFileSync(new URL('../engine.js',import.meta.url),'utf8');const named=source.slice(source.indexOf('function drawSourceCard'),source.indexOf('function drawSpecific'));assert.ok(!named.includes('drawPressure('));const specific=source.slice(source.indexOf('if(k===10){'),source.indexOf('if(k===11||k===13)'));assert.ok(specific.includes('drawPressure(g,sourceTime'));
+console.log('PASS: 17-second HF rotation without pressure overlay, MODEL OVER DOWNLOADED limited to 27–28-second mascot shot with safe caption width.');

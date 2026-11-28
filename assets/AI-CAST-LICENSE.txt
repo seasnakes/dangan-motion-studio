@@ -1,0 +1,8 @@
+AI schoolgirl designs: lshhhhhhh / ai-school-op
+Source: https://github.com/lshhhhhhh/ai-school-op/tree/main/cast/designs
+License: CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/
+Applies to: ai-*.png and gpt-school-cutout.png
+Modification: white background removal using image editing tool, 2026-10-01.
+Original character identities and school uniform designs retained as reference; generated cutouts may contain small differences.
+
+V7 additional Perplexity side pose: generated edit from the same CC BY-NC 4.0 Perplexity reference; attribution and noncommercial share-alike terms above apply. camera-prop.png: newly generated camera illustration, no external product logo. RTX PRO 6000 is a stylized vector illustration in opening-design.js.

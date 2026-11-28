@@ -1,0 +1,93 @@
+{
+  "requestedEntry": "https://huggingface.co/spaces/lmarena-ai/arena-leaderboard",
+  "entryIframe": "https://lmarena-ai-arena-leaderboard.static.hf.space/index.html",
+  "currentDestination": "https://arena.ai/leaderboard/text",
+  "logos": {
+    "gemini": {
+      "organization": "Google",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-gemini.svg"
+    },
+    "claude": {
+      "organization": "Anthropic",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-claude.svg"
+    },
+    "llama": {
+      "organization": "Meta",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-llama.svg"
+    },
+    "kimi": {
+      "organization": "Moonshot",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-kimi.svg"
+    },
+    "gpt": {
+      "organization": "OpenAI",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-gpt.svg"
+    },
+    "qwen": {
+      "organization": "Alibaba",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-qwen.svg"
+    },
+    "xiaomi": {
+      "organization": "Xiaomi",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-xiaomi.svg"
+    },
+    "glm": {
+      "organization": "Z.ai",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-glm.svg"
+    },
+    "grok": {
+      "organization": "SpaceXAI",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-grok.svg"
+    },
+    "deepseek": {
+      "organization": "DeepSeek",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-deepseek.svg"
+    },
+    "ernie": {
+      "organization": "Baidu",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-ernie.svg"
+    },
+    "hunyuan": {
+      "organization": "Tencent",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-hunyuan.svg"
+    },
+    "doubao": {
+      "organization": "Bytedance",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-doubao.svg"
+    },
+    "minimax": {
+      "organization": "MiniMax",
+      "source": "https://arena.ai/leaderboard/text",
+      "path": "assets/logo-minimax.svg"
+    },
+    "suno": {
+      "organization": "Suno",
+      "source": "https://suno.com",
+      "path": "assets/logo-suno.svg"
+    },
+    "perplexity": {
+      "organization": "Perplexity",
+      "source": "https://live.standards.site/perplexity/logo",
+      "path": "assets/logo-perplexity.svg"
+    }
+  },
+  "notPresentOnTextLeaderboard": [
+    "suno",
+    "perplexity"
+  ],
+  "supplementedFromOfficialBrandPages": true,
+  "huggingfaceLogoSource": "https://huggingface.co/front/assets/huggingface_logo-noborder.svg"
+}

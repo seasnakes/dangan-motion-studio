@@ -1,0 +1,42 @@
+import {PRESETS,characterMotion,markFromEyes} from './character-motion.js?v=29';
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clamp=v=>Math.max(0,Math.min(1,v));
+let opened=false;
+export async function prepareCharacter(file,{apply,status}){
+ if(!file||opened)return;
+ if(!['image/png','image/jpeg','image/webp'].includes(file.type)){status('请使用 PNG、JPG 或 WebP 图片');return}
+ if(file.size>20*1024*1024){status('人物图片上限为 20 MB');return}
+ opened=true;
+ const dialog=document.createElement('dialog');dialog.className='character-dialog';dialog.id='characterDialog';
+ dialog.innerHTML=`<div class="prepare-head"><div><span class="eyebrow">人物准备</span><h2>确认后，再替换。</h2></div><button id="prepareClose" aria-label="取消人物替换">×</button></div><p class="fine">${esc(file.name)} · 当前项目保持原样，应用后才会自动保存。</p><div class="prepare-grid"><div class="prepare-preview"><canvas id="prepareCanvas" width="650" height="720" aria-label="抠图与双眼定位预览"></canvas><div class="prepare-tools"><button id="eyeZoom">放大双眼</button><button id="adjustEyes">校正双眼</button><button id="downloadCutout" disabled>下载抠图</button></div><p id="eyeHint" class="fine">处理完成后显示双眼定位。</p></div><div class="prepare-options"><label>背景处理<select id="prepareBackground"><option value="auto">自动（透明图直接保留）</option><option value="remove">重新自动抠图</option><option value="keep">保留原图背景</option></select></label><button id="retryPrepare" disabled>重新处理</button><p id="prepareState" role="status">正在本机抠图、识别双眼与提取颜色…首次加载会稍久。</p><div id="prepareResult" hidden><label>人物主题色<input id="prepareColor" type="color"></label><div id="preparePalette" class="prepare-palette"></div><div class="divider">动画预设</div><div id="preparePresets" class="prepare-presets"></div><p id="presetReason" class="fine"></p><p class="fine">预设控制立绘的轻摆、呼吸或跃动，原有镜头顺序不变。</p><label><input id="useEyeMarks" type="checkbox" checked> 使用已确认的双眼定位</label><p id="faceWarning" class="fine"></p></div></div></div><div class="dialog-actions"><button id="cancelPrepare">取消</button><button id="applyPrepare" class="primary" disabled>应用替换</button></div>`;
+ document.body.append(dialog);dialog.showModal();
+ const q=s=>dialog.querySelector(s),canvas=q('#prepareCanvas'),ctx=canvas.getContext('2d');
+ let result=null,img=null,eyes=null,preset='follow',zoom=false,adjust=false,adjustView=null,point=0,frame,controller,processing=false,applying=false,closed=false,view={x:0,y:0,w:1,h:1},paintAt=performance.now();
+ const updateHint=()=>q('#eyeHint').textContent=adjust?`请点击图片中的${point===0?'左侧眼睛':'右侧眼睛'}中心（按画面左右）。`:eyes?'圆点为双眼中心；位置不准时可手动校正。':'未找到可靠双眼，请点击“校正双眼”标记两点。';
+ function close(){if(applying)return;closed=true;controller?.abort();cancelAnimationFrame(frame);dialog.close();dialog.remove();opened=false}
+ q('#prepareClose').onclick=close;q('#cancelPrepare').onclick=close;dialog.addEventListener('cancel',e=>{e.preventDefault();close()});
+ function paint(now){if(closed)return;ctx.clearRect(0,0,650,720);for(let y=0;y<720;y+=20)for(let x=0;x<650;x+=20){ctx.fillStyle=(x/20+y/20)%2?'#e1e3eb':'#f6f7fa';ctx.fillRect(x,y,20,20)}
+  if(img){view={x:0,y:0,w:1,h:1};if(adjust&&adjustView)view={...adjustView};else if(zoom&&eyes){const cx=(eyes[0][0]+eyes[1][0])/2,cy=(eyes[0][1]+eyes[1][1])/2,span=Math.max(.18,(Math.abs(eyes[1][0]-eyes[0][0]))*4);view={x:Math.max(0,Math.min(1-span,cx-span/2)),y:Math.max(0,cy-span*img.width/img.height*.65),w:span,h:span*img.width/img.height*720/650};}
+   const scale=Math.min(650/(img.width*view.w),720/(img.height*view.h)),w=img.width*view.w*scale,h=img.height*view.h*scale,ox=(650-w)/2,oy=(720-h)/2;
+   const m=adjust||zoom?characterMotion({animationPreset:'follow'}):characterMotion({animationPreset:preset},(now-paintAt)/1000);
+   ctx.save();ctx.translate(325,360);ctx.translate(m.x*650,m.y*720);ctx.rotate(m.roll);ctx.scale(m.scale,m.scale);ctx.translate(-325,-360);ctx.drawImage(img,view.x*img.width,view.y*img.height,view.w*img.width,view.h*img.height,ox,oy,w,h);
+   if(eyes){eyes.forEach((p,i)=>{const x=ox+(p[0]-view.x)/view.w*w,y=oy+(p[1]-view.y)/view.h*h;ctx.beginPath();ctx.arc(x,y,6,0,Math.PI*2);ctx.fillStyle=i?'#32cfe6':'#ff528a';ctx.fill();ctx.strokeStyle='white';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#222';ctx.font='bold 15px sans-serif';ctx.fillText(i?'右':'左',x+9,y-8)})}ctx.restore();
+   canvas._view={...view,ox,oy,w,h};
+  }frame=requestAnimationFrame(paint)
+ }frame=requestAnimationFrame(paint);
+ q('#eyeZoom').onclick=()=>{zoom=!zoom;q('#eyeZoom').textContent=zoom?'查看全身':'放大双眼'};
+ q('#adjustEyes').onclick=()=>{if(!img)return;adjustView={...view};adjust=true;point=0;updateHint()};
+ canvas.onclick=e=>{if(!adjust||!img)return;const r=canvas.getBoundingClientRect(),v=canvas._view,x=(e.clientX-r.left)*650/r.width,y=(e.clientY-r.top)*720/r.height;if(x<v.ox||y<v.oy||x>v.ox+v.w||y>v.oy+v.h)return;const coordinate=[clamp(v.x+(x-v.ox)/v.w*view.w),clamp(v.y+(y-v.oy)/v.h*view.h)];
+  if(point===0){eyes=[coordinate,coordinate];point=1}else{eyes[1]=coordinate;eyes.sort((a,b)=>a[0]-b[0]);adjust=false;q('#useEyeMarks').checked=true;q('#faceWarning').textContent='双眼已手动校正，请检查预览。'}updateHint();q('#applyPrepare').disabled=processing;
+ };
+ function presetButtons(){q('#preparePresets').innerHTML=Object.entries(PRESETS).map(([key,name])=>`<button data-preset="${key}" type="button" class="${preset===key?'selected':''}">${name}${result?.recommendedPreset===key?' · 推荐':''}</button>`).join('');q('#preparePresets').querySelectorAll('button').forEach(b=>b.onclick=()=>{preset=b.dataset.preset;paintAt=performance.now();presetButtons()})}
+ async function run(){if(processing)return;processing=true;result=null;q('#applyPrepare').disabled=true;q('#retryPrepare').disabled=true;q('#downloadCutout').disabled=true;q('#prepareResult').hidden=true;q('#prepareState').textContent='正在本机抠图、识别双眼与提取颜色…';controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),300000);
+  try{const res=await fetch('/api/character?background='+q('#prepareBackground').value,{method:'POST',headers:{'Content-Type':file.type},body:file,signal:controller.signal});const data=await res.json();if(!res.ok)throw Error(data.error||'人物处理服务不可用');if(closed)return;const image=new Image();image.src=data.image;await image.decode();if(closed)return;result=data;img=image;eyes=data.face?[data.face.leftEye,data.face.rightEye]:null;preset=data.recommendedPreset;zoom=false;adjust=false;q('#prepareColor').value=data.color;q('#preparePalette').innerHTML=data.palette.map(c=>`<button style="--swatch:${c}" data-color="${c}" title="${c}" aria-label="选择颜色 ${c}"></button>`).join('');q('#preparePalette').querySelectorAll('button').forEach(b=>b.onclick=()=>q('#prepareColor').value=b.dataset.color);presetButtons();q('#presetReason').textContent=`根据${data.composition}构图推荐，可切换比较。`;q('#prepareState').textContent=`${data.background} · ${data.width} × ${data.height} · ${data.seconds} 秒`;q('#faceWarning').textContent=data.face?`检测置信度 ${Math.round(data.face.confidence*100)}%${data.faces.length>1?'；检测到多张脸，请确认选中的主体。':''}`:'未可靠识别双眼。请手动标记，或取消双眼定位选项后应用。';q('#useEyeMarks').checked=!!eyes;q('#prepareResult').hidden=false;q('#applyPrepare').disabled=false;q('#downloadCutout').disabled=false;updateHint();
+  }catch(e){if(!closed)q('#prepareState').textContent=e.name==='AbortError'?'处理超时，可重新处理。':e.message.includes('JSON')?'人物处理服务未启动，请按 README 启动。':e.message}finally{clearTimeout(timeout);processing=false;if(!closed)q('#retryPrepare').disabled=false}
+ }
+ q('#retryPrepare').onclick=run;
+ q('#downloadCutout').onclick=()=>{if(!result)return;const a=document.createElement('a');a.href=result.image;a.download='人物-透明立绘.png';a.click()};
+ q('#applyPrepare').onclick=async()=>{if(!result||applying||processing)return;const useMarks=q('#useEyeMarks').checked;if(useMarks&&(!eyes||adjust)){q('#faceWarning').textContent='请完成两只眼睛的标记。';return}const marks=useMarks?markFromEyes(...eyes,result.width,result.height):null;if(marks&&marks.eyeDistance<.006){q('#faceWarning').textContent='两只眼睛太接近，请重新标记。';return}applying=true;q('#applyPrepare').disabled=true;try{await apply({image:result.image,color:q('#prepareColor').value,landmarks:marks,animationPreset:preset,useOriginalPoses:false,x:0,y:0,scale:1,flip:false,preparation:{palette:result.palette,background:result.background,models:result.models}});applying=false;close()}catch(e){q('#prepareState').textContent='应用失败：'+e.message;applying=false;q('#applyPrepare').disabled=false}};
+ await run();
+}
