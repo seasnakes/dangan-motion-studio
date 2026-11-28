@@ -1,0 +1,1830 @@
+[
+  {
+    "character": "Hajime_Hinata",
+    "pose": 1,
+    "file": "assets/sprites/Hajime_Hinata-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/df/Hajime_Hinata_Fullbody_Sprite_01.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 2,
+    "file": "assets/sprites/Hajime_Hinata-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c6/Hajime_Hinata_Fullbody_Sprite_02.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 3,
+    "file": "assets/sprites/Hajime_Hinata-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/bf/Hajime_Hinata_Fullbody_Sprite_03.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 4,
+    "file": "assets/sprites/Hajime_Hinata-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/b6/Hajime_Hinata_Fullbody_Sprite_04.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 5,
+    "file": "assets/sprites/Hajime_Hinata-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/13/Hajime_Hinata_Fullbody_Sprite_05.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 6,
+    "file": "assets/sprites/Hajime_Hinata-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/63/Hajime_Hinata_Fullbody_Sprite_06.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 7,
+    "file": "assets/sprites/Hajime_Hinata-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f6/Hajime_Hinata_Fullbody_Sprite_07.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 8,
+    "file": "assets/sprites/Hajime_Hinata-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/fc/Hajime_Hinata_Fullbody_Sprite_08.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 9,
+    "file": "assets/sprites/Hajime_Hinata-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/13/Hajime_Hinata_Fullbody_Sprite_09.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 10,
+    "file": "assets/sprites/Hajime_Hinata-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/00/Hajime_Hinata_Fullbody_Sprite_10.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 11,
+    "file": "assets/sprites/Hajime_Hinata-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e1/Hajime_Hinata_Fullbody_Sprite_11.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 12,
+    "file": "assets/sprites/Hajime_Hinata-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/3b/Hajime_Hinata_Fullbody_Sprite_12.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 13,
+    "file": "assets/sprites/Hajime_Hinata-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7c/Hajime_Hinata_Fullbody_Sprite_13.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 14,
+    "file": "assets/sprites/Hajime_Hinata-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e0/Hajime_Hinata_Fullbody_Sprite_14.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 15,
+    "file": "assets/sprites/Hajime_Hinata-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f4/Hajime_Hinata_Fullbody_Sprite_15.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 16,
+    "file": "assets/sprites/Hajime_Hinata-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/44/Hajime_Hinata_Fullbody_Sprite_16.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 17,
+    "file": "assets/sprites/Hajime_Hinata-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e7/Hajime_Hinata_Fullbody_Sprite_17.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 18,
+    "file": "assets/sprites/Hajime_Hinata-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/90/Hajime_Hinata_Fullbody_Sprite_18.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 19,
+    "file": "assets/sprites/Hajime_Hinata-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/06/Hajime_Hinata_Fullbody_Sprite_19.png/revision/latest"
+  },
+  {
+    "character": "Hajime_Hinata",
+    "pose": 20,
+    "file": "assets/sprites/Hajime_Hinata-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/6d/Hajime_Hinata_Fullbody_Sprite_20.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 1,
+    "file": "assets/sprites/Chiaki_Nanami-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a2/Chiaki_Nanami_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 2,
+    "file": "assets/sprites/Chiaki_Nanami-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c2/Chiaki_Nanami_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 3,
+    "file": "assets/sprites/Chiaki_Nanami-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e3/Chiaki_Nanami_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 4,
+    "file": "assets/sprites/Chiaki_Nanami-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/0e/Chiaki_Nanami_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 5,
+    "file": "assets/sprites/Chiaki_Nanami-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/b8/Chiaki_Nanami_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 6,
+    "file": "assets/sprites/Chiaki_Nanami-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/3a/Chiaki_Nanami_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 7,
+    "file": "assets/sprites/Chiaki_Nanami-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/46/Chiaki_Nanami_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 8,
+    "file": "assets/sprites/Chiaki_Nanami-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/8c/Chiaki_Nanami_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 9,
+    "file": "assets/sprites/Chiaki_Nanami-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/df/Chiaki_Nanami_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 10,
+    "file": "assets/sprites/Chiaki_Nanami-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/fe/Chiaki_Nanami_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 11,
+    "file": "assets/sprites/Chiaki_Nanami-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/2a/Chiaki_Nanami_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 12,
+    "file": "assets/sprites/Chiaki_Nanami-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/49/Chiaki_Nanami_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 13,
+    "file": "assets/sprites/Chiaki_Nanami-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/04/Chiaki_Nanami_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 14,
+    "file": "assets/sprites/Chiaki_Nanami-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/eb/Chiaki_Nanami_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 15,
+    "file": "assets/sprites/Chiaki_Nanami-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f3/Chiaki_Nanami_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 16,
+    "file": "assets/sprites/Chiaki_Nanami-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f6/Chiaki_Nanami_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 17,
+    "file": "assets/sprites/Chiaki_Nanami-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a8/Chiaki_Nanami_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 18,
+    "file": "assets/sprites/Chiaki_Nanami-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f0/Chiaki_Nanami_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 19,
+    "file": "assets/sprites/Chiaki_Nanami-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/ba/Chiaki_Nanami_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Chiaki_Nanami",
+    "pose": 20,
+    "file": "assets/sprites/Chiaki_Nanami-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/70/Chiaki_Nanami_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 1,
+    "file": "assets/sprites/Sonia_Nevermind-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/2c/Sonia_Nevermind_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 2,
+    "file": "assets/sprites/Sonia_Nevermind-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f1/Sonia_Nevermind_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 3,
+    "file": "assets/sprites/Sonia_Nevermind-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/4b/Sonia_Nevermind_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 4,
+    "file": "assets/sprites/Sonia_Nevermind-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c3/Sonia_Nevermind_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 5,
+    "file": "assets/sprites/Sonia_Nevermind-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/43/Sonia_Nevermind_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 6,
+    "file": "assets/sprites/Sonia_Nevermind-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/bb/Sonia_Nevermind_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 7,
+    "file": "assets/sprites/Sonia_Nevermind-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/86/Sonia_Nevermind_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 8,
+    "file": "assets/sprites/Sonia_Nevermind-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/4d/Sonia_Nevermind_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 9,
+    "file": "assets/sprites/Sonia_Nevermind-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/4e/Sonia_Nevermind_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 10,
+    "file": "assets/sprites/Sonia_Nevermind-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/45/Sonia_Nevermind_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 11,
+    "file": "assets/sprites/Sonia_Nevermind-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e2/Sonia_Nevermind_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 12,
+    "file": "assets/sprites/Sonia_Nevermind-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e7/Sonia_Nevermind_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 13,
+    "file": "assets/sprites/Sonia_Nevermind-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/b1/Sonia_Nevermind_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 14,
+    "file": "assets/sprites/Sonia_Nevermind-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/8c/Sonia_Nevermind_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 15,
+    "file": "assets/sprites/Sonia_Nevermind-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e7/Sonia_Nevermind_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 16,
+    "file": "assets/sprites/Sonia_Nevermind-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d2/Sonia_Nevermind_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 17,
+    "file": "assets/sprites/Sonia_Nevermind-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a8/Sonia_Nevermind_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 18,
+    "file": "assets/sprites/Sonia_Nevermind-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/1d/Sonia_Nevermind_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 19,
+    "file": "assets/sprites/Sonia_Nevermind-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f2/Sonia_Nevermind_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 20,
+    "file": "assets/sprites/Sonia_Nevermind-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/38/Sonia_Nevermind_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 1,
+    "file": "assets/sprites/Akane_Owari-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e5/Akane_Owari_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 2,
+    "file": "assets/sprites/Akane_Owari-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/15/Akane_Owari_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 3,
+    "file": "assets/sprites/Akane_Owari-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/19/Akane_Owari_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 4,
+    "file": "assets/sprites/Akane_Owari-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/5/55/Akane_Owari_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 5,
+    "file": "assets/sprites/Akane_Owari-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7f/Akane_Owari_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 6,
+    "file": "assets/sprites/Akane_Owari-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/8a/Akane_Owari_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 7,
+    "file": "assets/sprites/Akane_Owari-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/48/Akane_Owari_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 8,
+    "file": "assets/sprites/Akane_Owari-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/4d/Akane_Owari_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 9,
+    "file": "assets/sprites/Akane_Owari-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/8c/Akane_Owari_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 10,
+    "file": "assets/sprites/Akane_Owari-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/bb/Akane_Owari_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 11,
+    "file": "assets/sprites/Akane_Owari-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/89/Akane_Owari_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 12,
+    "file": "assets/sprites/Akane_Owari-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/df/Akane_Owari_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 13,
+    "file": "assets/sprites/Akane_Owari-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d6/Akane_Owari_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 14,
+    "file": "assets/sprites/Akane_Owari-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/90/Akane_Owari_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 15,
+    "file": "assets/sprites/Akane_Owari-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a8/Akane_Owari_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 16,
+    "file": "assets/sprites/Akane_Owari-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/03/Akane_Owari_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 17,
+    "file": "assets/sprites/Akane_Owari-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/3a/Akane_Owari_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 18,
+    "file": "assets/sprites/Akane_Owari-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7a/Akane_Owari_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 19,
+    "file": "assets/sprites/Akane_Owari-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/37/Akane_Owari_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Akane_Owari",
+    "pose": 20,
+    "file": "assets/sprites/Akane_Owari-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c5/Akane_Owari_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 1,
+    "file": "assets/sprites/Hiyoko_Saionji-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/ba/Hiyoko_Saionji_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 2,
+    "file": "assets/sprites/Hiyoko_Saionji-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d2/Hiyoko_Saionji_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 3,
+    "file": "assets/sprites/Hiyoko_Saionji-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c5/Hiyoko_Saionji_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 4,
+    "file": "assets/sprites/Hiyoko_Saionji-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/fb/Hiyoko_Saionji_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 5,
+    "file": "assets/sprites/Hiyoko_Saionji-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/ca/Hiyoko_Saionji_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 6,
+    "file": "assets/sprites/Hiyoko_Saionji-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/0f/Hiyoko_Saionji_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 7,
+    "file": "assets/sprites/Hiyoko_Saionji-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/dc/Hiyoko_Saionji_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 8,
+    "file": "assets/sprites/Hiyoko_Saionji-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/22/Hiyoko_Saionji_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 9,
+    "file": "assets/sprites/Hiyoko_Saionji-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f3/Hiyoko_Saionji_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 10,
+    "file": "assets/sprites/Hiyoko_Saionji-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/46/Hiyoko_Saionji_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 11,
+    "file": "assets/sprites/Hiyoko_Saionji-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/72/Hiyoko_Saionji_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 12,
+    "file": "assets/sprites/Hiyoko_Saionji-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/65/Hiyoko_Saionji_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 13,
+    "file": "assets/sprites/Hiyoko_Saionji-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a7/Hiyoko_Saionji_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 14,
+    "file": "assets/sprites/Hiyoko_Saionji-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/78/Hiyoko_Saionji_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 15,
+    "file": "assets/sprites/Hiyoko_Saionji-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/b8/Hiyoko_Saionji_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 16,
+    "file": "assets/sprites/Hiyoko_Saionji-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/0f/Hiyoko_Saionji_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 17,
+    "file": "assets/sprites/Hiyoko_Saionji-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a4/Hiyoko_Saionji_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 18,
+    "file": "assets/sprites/Hiyoko_Saionji-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/49/Hiyoko_Saionji_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 19,
+    "file": "assets/sprites/Hiyoko_Saionji-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e2/Hiyoko_Saionji_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Hiyoko_Saionji",
+    "pose": 20,
+    "file": "assets/sprites/Hiyoko_Saionji-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/5/5c/Hiyoko_Saionji_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 1,
+    "file": "assets/sprites/Gundham_Tanaka-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/20/Gundham_Tanaka_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 2,
+    "file": "assets/sprites/Gundham_Tanaka-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d6/Gundham_Tanaka_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 3,
+    "file": "assets/sprites/Gundham_Tanaka-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c2/Gundham_Tanaka_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 4,
+    "file": "assets/sprites/Gundham_Tanaka-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/be/Gundham_Tanaka_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 5,
+    "file": "assets/sprites/Gundham_Tanaka-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/46/Gundham_Tanaka_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 6,
+    "file": "assets/sprites/Gundham_Tanaka-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/4d/Gundham_Tanaka_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 7,
+    "file": "assets/sprites/Gundham_Tanaka-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/df/Gundham_Tanaka_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 8,
+    "file": "assets/sprites/Gundham_Tanaka-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f3/Gundham_Tanaka_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 9,
+    "file": "assets/sprites/Gundham_Tanaka-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e5/Gundham_Tanaka_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 10,
+    "file": "assets/sprites/Gundham_Tanaka-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/97/Gundham_Tanaka_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 11,
+    "file": "assets/sprites/Gundham_Tanaka-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/20/Gundham_Tanaka_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 12,
+    "file": "assets/sprites/Gundham_Tanaka-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/25/Gundham_Tanaka_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 13,
+    "file": "assets/sprites/Gundham_Tanaka-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e1/Gundham_Tanaka_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 14,
+    "file": "assets/sprites/Gundham_Tanaka-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f9/Gundham_Tanaka_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 15,
+    "file": "assets/sprites/Gundham_Tanaka-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/81/Gundham_Tanaka_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 16,
+    "file": "assets/sprites/Gundham_Tanaka-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/dc/Gundham_Tanaka_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 17,
+    "file": "assets/sprites/Gundham_Tanaka-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/6a/Gundham_Tanaka_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 18,
+    "file": "assets/sprites/Gundham_Tanaka-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/26/Gundham_Tanaka_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 19,
+    "file": "assets/sprites/Gundham_Tanaka-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/18/Gundham_Tanaka_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Gundham_Tanaka",
+    "pose": 20,
+    "file": "assets/sprites/Gundham_Tanaka-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/9c/Gundham_Tanaka_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 1,
+    "file": "assets/sprites/Kazuichi_Soda-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7f/Kazuichi_Soda_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 2,
+    "file": "assets/sprites/Kazuichi_Soda-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/5/54/Kazuichi_Soda_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 3,
+    "file": "assets/sprites/Kazuichi_Soda-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/5/56/Kazuichi_Soda_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 4,
+    "file": "assets/sprites/Kazuichi_Soda-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/69/Kazuichi_Soda_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 5,
+    "file": "assets/sprites/Kazuichi_Soda-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/3f/Kazuichi_Soda_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 6,
+    "file": "assets/sprites/Kazuichi_Soda-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/82/Kazuichi_Soda_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 7,
+    "file": "assets/sprites/Kazuichi_Soda-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d2/Kazuichi_Soda_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 8,
+    "file": "assets/sprites/Kazuichi_Soda-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/2d/Kazuichi_Soda_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 9,
+    "file": "assets/sprites/Kazuichi_Soda-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/cd/Kazuichi_Soda_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 10,
+    "file": "assets/sprites/Kazuichi_Soda-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/3d/Kazuichi_Soda_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 11,
+    "file": "assets/sprites/Kazuichi_Soda-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/5/56/Kazuichi_Soda_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 12,
+    "file": "assets/sprites/Kazuichi_Soda-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/95/Kazuichi_Soda_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 13,
+    "file": "assets/sprites/Kazuichi_Soda-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/0e/Kazuichi_Soda_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 14,
+    "file": "assets/sprites/Kazuichi_Soda-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/cd/Kazuichi_Soda_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 15,
+    "file": "assets/sprites/Kazuichi_Soda-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7f/Kazuichi_Soda_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 16,
+    "file": "assets/sprites/Kazuichi_Soda-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/b5/Kazuichi_Soda_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 17,
+    "file": "assets/sprites/Kazuichi_Soda-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e8/Kazuichi_Soda_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 18,
+    "file": "assets/sprites/Kazuichi_Soda-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/5/5e/Kazuichi_Soda_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 19,
+    "file": "assets/sprites/Kazuichi_Soda-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/6e/Kazuichi_Soda_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Kazuichi_Soda",
+    "pose": 20,
+    "file": "assets/sprites/Kazuichi_Soda-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/be/Kazuichi_Soda_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 1,
+    "file": "assets/sprites/Mahiru_Koizumi-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/01/Mahiru_Koizumi_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 2,
+    "file": "assets/sprites/Mahiru_Koizumi-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/79/Mahiru_Koizumi_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 3,
+    "file": "assets/sprites/Mahiru_Koizumi-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/37/Mahiru_Koizumi_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 4,
+    "file": "assets/sprites/Mahiru_Koizumi-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/33/Mahiru_Koizumi_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 5,
+    "file": "assets/sprites/Mahiru_Koizumi-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/1b/Mahiru_Koizumi_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 6,
+    "file": "assets/sprites/Mahiru_Koizumi-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/df/Mahiru_Koizumi_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 7,
+    "file": "assets/sprites/Mahiru_Koizumi-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/99/Mahiru_Koizumi_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 8,
+    "file": "assets/sprites/Mahiru_Koizumi-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d0/Mahiru_Koizumi_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 9,
+    "file": "assets/sprites/Mahiru_Koizumi-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e9/Mahiru_Koizumi_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 10,
+    "file": "assets/sprites/Mahiru_Koizumi-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/6c/Mahiru_Koizumi_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 11,
+    "file": "assets/sprites/Mahiru_Koizumi-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/5/50/Mahiru_Koizumi_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 12,
+    "file": "assets/sprites/Mahiru_Koizumi-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e1/Mahiru_Koizumi_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 13,
+    "file": "assets/sprites/Mahiru_Koizumi-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/18/Mahiru_Koizumi_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 14,
+    "file": "assets/sprites/Mahiru_Koizumi-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e7/Mahiru_Koizumi_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 15,
+    "file": "assets/sprites/Mahiru_Koizumi-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/fc/Mahiru_Koizumi_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 16,
+    "file": "assets/sprites/Mahiru_Koizumi-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e5/Mahiru_Koizumi_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 17,
+    "file": "assets/sprites/Mahiru_Koizumi-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/31/Mahiru_Koizumi_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 18,
+    "file": "assets/sprites/Mahiru_Koizumi-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7e/Mahiru_Koizumi_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 19,
+    "file": "assets/sprites/Mahiru_Koizumi-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c1/Mahiru_Koizumi_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Mahiru_Koizumi",
+    "pose": 20,
+    "file": "assets/sprites/Mahiru_Koizumi-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/4e/Mahiru_Koizumi_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 1,
+    "file": "assets/sprites/Teruteru_Hanamura-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/1e/Teruteru_Hanamura_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 2,
+    "file": "assets/sprites/Teruteru_Hanamura-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f5/Teruteru_Hanamura_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 3,
+    "file": "assets/sprites/Teruteru_Hanamura-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/13/Teruteru_Hanamura_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 4,
+    "file": "assets/sprites/Teruteru_Hanamura-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/18/Teruteru_Hanamura_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 5,
+    "file": "assets/sprites/Teruteru_Hanamura-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7c/Teruteru_Hanamura_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 6,
+    "file": "assets/sprites/Teruteru_Hanamura-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d3/Teruteru_Hanamura_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 7,
+    "file": "assets/sprites/Teruteru_Hanamura-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/37/Teruteru_Hanamura_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 8,
+    "file": "assets/sprites/Teruteru_Hanamura-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a9/Teruteru_Hanamura_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 9,
+    "file": "assets/sprites/Teruteru_Hanamura-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a7/Teruteru_Hanamura_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 10,
+    "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)>"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 11,
+    "file": "assets/sprites/Teruteru_Hanamura-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/09/Teruteru_Hanamura_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 12,
+    "file": "assets/sprites/Teruteru_Hanamura-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/1f/Teruteru_Hanamura_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 13,
+    "file": "assets/sprites/Teruteru_Hanamura-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7d/Teruteru_Hanamura_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 14,
+    "file": "assets/sprites/Teruteru_Hanamura-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/8a/Teruteru_Hanamura_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 15,
+    "file": "assets/sprites/Teruteru_Hanamura-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/73/Teruteru_Hanamura_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 16,
+    "file": "assets/sprites/Teruteru_Hanamura-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/98/Teruteru_Hanamura_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 17,
+    "file": "assets/sprites/Teruteru_Hanamura-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/10/Teruteru_Hanamura_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 18,
+    "file": "assets/sprites/Teruteru_Hanamura-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c5/Teruteru_Hanamura_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 19,
+    "file": "assets/sprites/Teruteru_Hanamura-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/27/Teruteru_Hanamura_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 20,
+    "file": "assets/sprites/Teruteru_Hanamura-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d5/Teruteru_Hanamura_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 1,
+    "file": "assets/sprites/Nagito_Komaeda-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/78/Nagito_Komaeda_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 2,
+    "file": "assets/sprites/Nagito_Komaeda-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/4a/Nagito_Komaeda_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 3,
+    "file": "assets/sprites/Nagito_Komaeda-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/ba/Nagito_Komaeda_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 4,
+    "file": "assets/sprites/Nagito_Komaeda-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/6c/Nagito_Komaeda_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 5,
+    "file": "assets/sprites/Nagito_Komaeda-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/85/Nagito_Komaeda_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 6,
+    "file": "assets/sprites/Nagito_Komaeda-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/ec/Nagito_Komaeda_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 7,
+    "file": "assets/sprites/Nagito_Komaeda-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e3/Nagito_Komaeda_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 8,
+    "file": "assets/sprites/Nagito_Komaeda-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/23/Nagito_Komaeda_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 9,
+    "file": "assets/sprites/Nagito_Komaeda-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/11/Nagito_Komaeda_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 10,
+    "file": "assets/sprites/Nagito_Komaeda-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e4/Nagito_Komaeda_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 11,
+    "file": "assets/sprites/Nagito_Komaeda-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/0e/Nagito_Komaeda_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 12,
+    "file": "assets/sprites/Nagito_Komaeda-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/76/Nagito_Komaeda_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 13,
+    "file": "assets/sprites/Nagito_Komaeda-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/fe/Nagito_Komaeda_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 14,
+    "file": "assets/sprites/Nagito_Komaeda-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/43/Nagito_Komaeda_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 15,
+    "file": "assets/sprites/Nagito_Komaeda-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/ec/Nagito_Komaeda_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 16,
+    "file": "assets/sprites/Nagito_Komaeda-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/5/5a/Nagito_Komaeda_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 17,
+    "file": "assets/sprites/Nagito_Komaeda-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/07/Nagito_Komaeda_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 18,
+    "file": "assets/sprites/Nagito_Komaeda-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/2b/Nagito_Komaeda_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 19,
+    "file": "assets/sprites/Nagito_Komaeda-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/79/Nagito_Komaeda_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Nagito_Komaeda",
+    "pose": 20,
+    "file": "assets/sprites/Nagito_Komaeda-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/6e/Nagito_Komaeda_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 1,
+    "file": "assets/sprites/Nekomaru_Nidai-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/8d/Nekomaru_Nidai_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 2,
+    "file": "assets/sprites/Nekomaru_Nidai-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/66/Nekomaru_Nidai_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 3,
+    "file": "assets/sprites/Nekomaru_Nidai-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/0f/Nekomaru_Nidai_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 4,
+    "file": "assets/sprites/Nekomaru_Nidai-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/3f/Nekomaru_Nidai_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 5,
+    "file": "assets/sprites/Nekomaru_Nidai-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a3/Nekomaru_Nidai_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 6,
+    "file": "assets/sprites/Nekomaru_Nidai-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/ae/Nekomaru_Nidai_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 7,
+    "file": "assets/sprites/Nekomaru_Nidai-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/68/Nekomaru_Nidai_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 8,
+    "file": "assets/sprites/Nekomaru_Nidai-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f0/Nekomaru_Nidai_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 9,
+    "file": "assets/sprites/Nekomaru_Nidai-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/65/Nekomaru_Nidai_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 10,
+    "file": "assets/sprites/Nekomaru_Nidai-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/92/Nekomaru_Nidai_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 11,
+    "file": "assets/sprites/Nekomaru_Nidai-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/17/Nekomaru_Nidai_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 12,
+    "file": "assets/sprites/Nekomaru_Nidai-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/31/Nekomaru_Nidai_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 13,
+    "file": "assets/sprites/Nekomaru_Nidai-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/eb/Nekomaru_Nidai_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 14,
+    "file": "assets/sprites/Nekomaru_Nidai-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f0/Nekomaru_Nidai_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 15,
+    "file": "assets/sprites/Nekomaru_Nidai-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/3b/Nekomaru_Nidai_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 16,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 17,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 18,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 19,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "character": "Nekomaru_Nidai",
+    "pose": 20,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 1,
+    "file": "assets/sprites/Ibuki_Mioda-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/98/Ibuki_Mioda_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 2,
+    "file": "assets/sprites/Ibuki_Mioda-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/ae/Ibuki_Mioda_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 3,
+    "file": "assets/sprites/Ibuki_Mioda-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/31/Ibuki_Mioda_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 4,
+    "file": "assets/sprites/Ibuki_Mioda-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/67/Ibuki_Mioda_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 5,
+    "file": "assets/sprites/Ibuki_Mioda-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/16/Ibuki_Mioda_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 6,
+    "file": "assets/sprites/Ibuki_Mioda-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/5/52/Ibuki_Mioda_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 7,
+    "file": "assets/sprites/Ibuki_Mioda-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/69/Ibuki_Mioda_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 8,
+    "file": "assets/sprites/Ibuki_Mioda-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/3a/Ibuki_Mioda_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 9,
+    "file": "assets/sprites/Ibuki_Mioda-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e2/Ibuki_Mioda_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 10,
+    "file": "assets/sprites/Ibuki_Mioda-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/87/Ibuki_Mioda_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 11,
+    "file": "assets/sprites/Ibuki_Mioda-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d2/Ibuki_Mioda_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 12,
+    "file": "assets/sprites/Ibuki_Mioda-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/6f/Ibuki_Mioda_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 13,
+    "file": "assets/sprites/Ibuki_Mioda-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/20/Ibuki_Mioda_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 14,
+    "file": "assets/sprites/Ibuki_Mioda-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/3/3a/Ibuki_Mioda_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 15,
+    "file": "assets/sprites/Ibuki_Mioda-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/08/Ibuki_Mioda_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 16,
+    "file": "assets/sprites/Ibuki_Mioda-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c1/Ibuki_Mioda_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 17,
+    "file": "assets/sprites/Ibuki_Mioda-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/86/Ibuki_Mioda_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 18,
+    "file": "assets/sprites/Ibuki_Mioda-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d4/Ibuki_Mioda_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 19,
+    "file": "assets/sprites/Ibuki_Mioda-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/ba/Ibuki_Mioda_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Ibuki_Mioda",
+    "pose": 20,
+    "file": "assets/sprites/Ibuki_Mioda-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a9/Ibuki_Mioda_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 1,
+    "file": "assets/sprites/Peko_Pekoyama-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/b4/Peko_Pekoyama_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 2,
+    "file": "assets/sprites/Peko_Pekoyama-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/67/Peko_Pekoyama_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 3,
+    "file": "assets/sprites/Peko_Pekoyama-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/99/Peko_Pekoyama_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 4,
+    "file": "assets/sprites/Peko_Pekoyama-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/15/Peko_Pekoyama_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 5,
+    "file": "assets/sprites/Peko_Pekoyama-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c2/Peko_Pekoyama_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 6,
+    "file": "assets/sprites/Peko_Pekoyama-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/9d/Peko_Pekoyama_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 7,
+    "file": "assets/sprites/Peko_Pekoyama-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/06/Peko_Pekoyama_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 8,
+    "file": "assets/sprites/Peko_Pekoyama-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/9a/Peko_Pekoyama_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 9,
+    "file": "assets/sprites/Peko_Pekoyama-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a3/Peko_Pekoyama_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 10,
+    "file": "assets/sprites/Peko_Pekoyama-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/0a/Peko_Pekoyama_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 11,
+    "file": "assets/sprites/Peko_Pekoyama-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/cd/Peko_Pekoyama_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 12,
+    "file": "assets/sprites/Peko_Pekoyama-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/20/Peko_Pekoyama_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 13,
+    "file": "assets/sprites/Peko_Pekoyama-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/72/Peko_Pekoyama_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 14,
+    "file": "assets/sprites/Peko_Pekoyama-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/5/58/Peko_Pekoyama_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 15,
+    "file": "assets/sprites/Peko_Pekoyama-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/64/Peko_Pekoyama_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 16,
+    "file": "assets/sprites/Peko_Pekoyama-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/a/a9/Peko_Pekoyama_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 17,
+    "file": "assets/sprites/Peko_Pekoyama-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d0/Peko_Pekoyama_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 18,
+    "file": "assets/sprites/Peko_Pekoyama-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/46/Peko_Pekoyama_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 19,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "character": "Peko_Pekoyama",
+    "pose": 20,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 1,
+    "file": "assets/sprites/Mikan_Tsumiki-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c9/Mikan_Tsumiki_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 2,
+    "file": "assets/sprites/Mikan_Tsumiki-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/eb/Mikan_Tsumiki_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 3,
+    "file": "assets/sprites/Mikan_Tsumiki-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/22/Mikan_Tsumiki_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 4,
+    "file": "assets/sprites/Mikan_Tsumiki-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/90/Mikan_Tsumiki_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 5,
+    "file": "assets/sprites/Mikan_Tsumiki-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/9b/Mikan_Tsumiki_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 6,
+    "file": "assets/sprites/Mikan_Tsumiki-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/26/Mikan_Tsumiki_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 7,
+    "file": "assets/sprites/Mikan_Tsumiki-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/bf/Mikan_Tsumiki_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 8,
+    "file": "assets/sprites/Mikan_Tsumiki-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/19/Mikan_Tsumiki_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 9,
+    "file": "assets/sprites/Mikan_Tsumiki-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/b7/Mikan_Tsumiki_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 10,
+    "file": "assets/sprites/Mikan_Tsumiki-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/14/Mikan_Tsumiki_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 11,
+    "file": "assets/sprites/Mikan_Tsumiki-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/0/00/Mikan_Tsumiki_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 12,
+    "file": "assets/sprites/Mikan_Tsumiki-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/db/Mikan_Tsumiki_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 13,
+    "file": "assets/sprites/Mikan_Tsumiki-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/88/Mikan_Tsumiki_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 14,
+    "file": "assets/sprites/Mikan_Tsumiki-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/4b/Mikan_Tsumiki_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 15,
+    "file": "assets/sprites/Mikan_Tsumiki-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/f/f4/Mikan_Tsumiki_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 16,
+    "file": "assets/sprites/Mikan_Tsumiki-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/4/45/Mikan_Tsumiki_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 17,
+    "file": "assets/sprites/Mikan_Tsumiki-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/bc/Mikan_Tsumiki_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 18,
+    "file": "assets/sprites/Mikan_Tsumiki-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/60/Mikan_Tsumiki_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 19,
+    "file": "assets/sprites/Mikan_Tsumiki-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/85/Mikan_Tsumiki_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Mikan_Tsumiki",
+    "pose": 20,
+    "file": "assets/sprites/Mikan_Tsumiki-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/72/Mikan_Tsumiki_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 1,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-1.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/cc/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%281%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 2,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-2.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7f/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%282%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 3,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-3.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/14/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%283%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 4,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-4.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/60/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%284%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 5,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-5.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e3/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%285%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 6,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-6.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e2/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%286%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 7,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-7.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/d3/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%287%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 8,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-8.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/e4/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%288%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 9,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-9.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/8b/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%289%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 10,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-10.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/cd/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2810%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 11,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-11.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7e/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2811%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 12,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-12.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/d/db/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2812%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 13,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-13.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7a/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2813%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 14,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-14.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/be/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2814%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 15,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-15.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/e/ec/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2815%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 16,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-16.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/b/b1/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2816%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 17,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-17.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/74/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2817%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 18,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-18.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c0/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2818%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 19,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-19.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/7f/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2819%29.png/revision/latest"
+  },
+  {
+    "character": "Fuyuhiko_Kuzuryuu",
+    "pose": 20,
+    "file": "assets/sprites/Fuyuhiko_Kuzuryuu-20.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/c/c1/Fuyuhiko_Kuzuryuu_Fullbody_Sprite_%2820%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 21,
+    "file": "assets/sprites/Sonia_Nevermind-21.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/2/2d/Sonia_Nevermind_Fullbody_Sprite_%2821%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 22,
+    "file": "assets/sprites/Sonia_Nevermind-22.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/6/62/Sonia_Nevermind_Fullbody_Sprite_%2822%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 23,
+    "file": "assets/sprites/Sonia_Nevermind-23.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/7/72/Sonia_Nevermind_Fullbody_Sprite_%2823%29.png/revision/latest"
+  },
+  {
+    "character": "Sonia_Nevermind",
+    "pose": 24,
+    "file": "assets/sprites/Sonia_Nevermind-24.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/8/8f/Sonia_Nevermind_Fullbody_Sprite_%2824%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 21,
+    "file": "assets/sprites/Teruteru_Hanamura-21.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/1/13/Teruteru_Hanamura_Fullbody_Sprite_%2821%29.png/revision/latest"
+  },
+  {
+    "character": "Teruteru_Hanamura",
+    "pose": 22,
+    "file": "assets/sprites/Teruteru_Hanamura-22.webp",
+    "source": "https://static.wikia.nocookie.net/danganronpa/images/9/9d/Teruteru_Hanamura_Fullbody_Sprite_%2822%29.png/revision/latest"
+  }
+]

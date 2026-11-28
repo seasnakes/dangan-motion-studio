@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Hajime_Hinata",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "Chiaki_Nanami",
+    "file": "assets/sprites/Chiaki_Nanami-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/a/a2/Chiaki_Nanami_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 54978
+  },
+  {
+    "name": "Sonia_Nevermind",
+    "file": "assets/sprites/Sonia_Nevermind-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/2/2c/Sonia_Nevermind_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 63804
+  },
+  {
+    "name": "Akane_Owari",
+    "file": "assets/sprites/Akane_Owari-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/e/e5/Akane_Owari_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 70328
+  },
+  {
+    "name": "Hiyoko_Saionji",
+    "file": "assets/sprites/Hiyoko_Saionji-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/b/ba/Hiyoko_Saionji_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 85100
+  },
+  {
+    "name": "Gundham_Tanaka",
+    "file": "assets/sprites/Gundham_Tanaka-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/2/20/Gundham_Tanaka_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 107870
+  },
+  {
+    "name": "Kazuichi_Soda",
+    "file": "assets/sprites/Kazuichi_Soda-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/7/7f/Kazuichi_Soda_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 96610
+  },
+  {
+    "name": "Mahiru_Koizumi",
+    "file": "assets/sprites/Mahiru_Koizumi-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/0/01/Mahiru_Koizumi_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 58272
+  },
+  {
+    "name": "Teruteru_Hanamura",
+    "file": "assets/sprites/Teruteru_Hanamura-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/1/1e/Teruteru_Hanamura_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 61318
+  },
+  {
+    "name": "Nagito_Komaeda",
+    "file": "assets/sprites/Nagito_Komaeda-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/7/78/Nagito_Komaeda_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 76950
+  },
+  {
+    "name": "Nekomaru_Nidai",
+    "file": "assets/sprites/Nekomaru_Nidai-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/8/8d/Nekomaru_Nidai_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 112164
+  },
+  {
+    "name": "Ibuki_Mioda",
+    "file": "assets/sprites/Ibuki_Mioda-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/9/98/Ibuki_Mioda_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 84540
+  },
+  {
+    "name": "Peko_Pekoyama",
+    "file": "assets/sprites/Peko_Pekoyama-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/b/b4/Peko_Pekoyama_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 61366
+  },
+  {
+    "name": "Mikan_Tsumiki",
+    "file": "assets/sprites/Mikan_Tsumiki-1.webp",
+    "url": "https://static.wikia.nocookie.net/danganronpa/images/c/c9/Mikan_Tsumiki_Fullbody_Sprite_%281%29.png/revision/latest",
+    "size": 68624
+  },
+  {
+    "name": "Fuyuhiko_Kuzuryu",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "Ultimate_Imposter",
+    "error": "HTTP Error 404: Not Found"
+  }
+]
